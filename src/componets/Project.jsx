@@ -3,12 +3,22 @@ import React from 'react';
 const Project = () => {
   const projectList = [
     {
+      id: 7,
+      title: 'Smart Contact Manager - Cloud Address Book',
+      description:
+        'A secure, cloud-based contact management platform featuring role-based authentication, instant search, profile customization, and cloud image storage with Dockerized deployment.',
+      techStack: ['Java', 'Spring Boot', 'Spring Security', 'React', 'MySQL (TiDB)', 'Cloudinary', 'Docker'],
+      githubLink: 'https://github.com/itszaidsidd/smartcontact',
+      liveLink: 'https://mycontactbook.vercel.app/',
+      category: 'Full Stack Web App',
+    },
+    {
       id: 1,
       title: 'Interactive E-Learning & Quiz Platform',
       description:
         'An engaging education portal designed for students to take programming quizzes, track learning progress, and practice core concepts.',
       techStack: ['Java', 'Spring Boot', 'React', 'MySQL', 'Tailwind CSS'],
-      githubLink: 'https://github.com/itszaidsidd/Knowledge-Zone-an-E-Learning-Plateform',
+      githubLink: 'https://knowledgezone.vercel.app/',
       liveLink: 'https://knowledge-zone-an-e-learning-platef.vercel.app/',
       category: 'EdTech Platform',
     },
@@ -18,8 +28,8 @@ const Project = () => {
     //   description:
     //     'A comprehensive platform built to digitize case records, manage investigation workflows, and maintain structured records for law enforcement administration.',
     //   techStack: ['React', 'Node.js', 'Express', 'MongoDB', 'Tailwind CSS'],
-    //   githubLink: 'https://github.com',
-    //   liveLink: '#',
+    //   githubLink: '',
+    //   liveLink: '',
     //   category: 'Full Stack Web App',
     // },
     {
@@ -84,14 +94,7 @@ const Project = () => {
               key={project.id}
               className="group bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden hover:border-violet-500/50 transition-all duration-300 flex flex-col justify-between shadow-xl"
             >
-              {/* Card Header & Preview Placeholder */}
               <div>
-                {/* <div className="w-full h-48 bg-slate-800/80 border-b border-slate-800 relative overflow-hidden flex items-center justify-center text-slate-500 font-medium">
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent z-10 opacity-70" />
-                  <span className="group-hover:scale-105 transition-transform duration-300 z-0">
-                    {project.title} Preview Image
-                  </span>
-                </div> */}
 
                 {/* Card Content */}
                 <div className="p-6 sm:p-8">
@@ -129,7 +132,7 @@ const Project = () => {
                 >
                   GitHub
                 </a>
-                {(project.id == 1 || project.id == 3) &&
+                {(project.id == 1 || project.id == 3 || project.id == 7) &&
                   <a
                     href={project.liveLink}
                     target="_blank"
