@@ -14,24 +14,15 @@ const Project = () => {
     },
     {
       id: 1,
-      title: 'Interactive E-Learning & Quiz Platform',
+      title: 'Interactive E-Learning Platform',
       description:
-        'An engaging education portal designed for students to take programming quizzes, track learning progress, and practice core concepts.',
+        'An educational web application designed to help students explore programming courses, access lessons, and manage their learning journey through an interactive learning environment.',
       techStack: ['Java', 'Spring Boot', 'React', 'MySQL', 'Tailwind CSS'],
       githubLink: 'https://knowledgezone.vercel.app/',
       liveLink: 'https://knowledge-zone-an-e-learning-platef.vercel.app/',
       category: 'EdTech Platform',
     },
-    // {
-    //   id: 2,
-    //   title: 'Police Case Management System',
-    //   description:
-    //     'A comprehensive platform built to digitize case records, manage investigation workflows, and maintain structured records for law enforcement administration.',
-    //   techStack: ['React', 'Node.js', 'Express', 'MongoDB', 'Tailwind CSS'],
-    //   githubLink: '',
-    //   liveLink: '',
-    //   category: 'Full Stack Web App',
-    // },
+
     {
       id: 3,
       title: 'Developer Portfolio & Resource Hub',
@@ -84,7 +75,8 @@ const Project = () => {
             Featured Projects
           </h2>
           <p className="text-slate-400 text-base sm:text-lg mt-3 max-w-2xl">
-            Here are some of the key web applications and full-stack solutions I have developed.
+            {/* Here are some of the key web applications and full-stack solutions I have developed. */}
+            Here are some of the web applications and software solutions I have developed using modern technologies.
           </p>
         </div>
 

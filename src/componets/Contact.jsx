@@ -68,7 +68,8 @@ const Contact = () => {
               <div className="bg-white border border-slate-200 p-8 rounded-2xl shadow-sm">
                 <h3 className="text-2xl font-bold text-slate-900 mb-6">Let's Connect</h3>
                 <p className="text-slate-600 leading-relaxed mb-8">
-                  I am open to full-time roles, freelance projects, and teaching opportunities. Drop a message or send an email directly!
+                  {/* I am open to full-time roles, freelance projects, and teaching opportunities. Drop a message or send an email directly! */}
+                  I am open to entry-level software development opportunities, Java Developer roles, internships, freelance projects, and teaching opportunities.
                 </p>
 
                 <div className="space-y-6">
@@ -100,7 +101,8 @@ const Contact = () => {
                     </div>
                     <div>
                       <p className="text-xs font-semibold text-slate-500 uppercase tracking-wider">Status</p>
-                      <p className="text-emerald-600 font-medium">Available for Hire & Projects</p>
+                      {/* <p className="text-emerald-600 font-medium">Available for Hire & Projects</p> */}
+                      <p className="text-emerald-600 font-medium">Open to Software Development Opportunities</p>
                     </div>
                   </div>
                 </div>

@@ -11,7 +11,7 @@ const Footer = () => {
                 MOHD ZAID<span className="text-violet-600">.</span>
               </a>
               <p className="text-slate-400 text-sm max-w-sm leading-relaxed">
-                Full Stack Developer & Educator building robust software solutions, backend APIs, and modern responsive frontend interfaces.
+                Java Developer & MCA Student building backend applications, REST APIs, and modern web experiences using Java, Spring Boot, React, and MySQL.
               </p>
 
               <div className="pt-2">
